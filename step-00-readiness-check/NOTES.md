@@ -30,5 +30,5 @@ Remotes: `origin` is my fork (Asifkhan83/learn-mcp), and `upstream` is panaversi
 ## Reflection
 
 - What I learned: How to fork a repository and set up GitHub Desktop, run commands in the terminal, and read through outputs and error messages. I also picked up the basics of SQL and HTTP.
-- What was hard, and how I got past it: Wrapping my head around async/await and how the fetch function works. How I got past it: First understand it and then implement it in step 00.
+- What was hard, and how I got past it: Wrapping my head around async/await and how the fetch function works. First understand it and then implement it in step 00.
 - What I will learn next on my own: Getting more comfortable with TypeScript and Wrangler, and setting up my Cloudflare account.
