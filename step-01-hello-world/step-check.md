@@ -4,16 +4,8 @@ Made by the work-checker skill (scripts/check.py). No AI: the same files always 
 
 **Read:** `step-01-hello-world\README.md` (its Submission checklist); the files in `step-01-hello-world`; git (tracked files, tags, changes); `npm run typecheck`, `npm test` and the architecture check; the live /mcp URL, called without signing in
 
-## Exceptions to look into (12)
+## Exceptions to look into (4)
 
-- [ ] Files the step asks for: `claude.png` is missing
-- [ ] NOTES.md: no `Route:` line, or more than one route left in it (layout in docs/notes-template.md)
-- [ ] NOTES.md: no `Hours:` line with numbers (layout in docs/notes-template.md)
-- [ ] NOTES.md: no `Practice:` line: step 22's scorer reads it (not graded)
-- [ ] NOTES.md: the reflection line on what you learned is missing or empty
-- [ ] NOTES.md: the reflection line on what was hard and how you got past it is missing or empty
-- [ ] NOTES.md: the reflection line on what you will learn next on your own is missing or empty
-- [ ] Git: no package-lock.json committed: pin versions
 - [ ] The bootcamp's stack and tenancy rules (AGENTS.md): cloudflare.config.ts still sets nodejs_compat
 - [ ] Typecheck, tests and architecture (--run): `npm typecheck` exited with code 127. What it said: [WinError 2] The system cannot find the file specified
 - [ ] Typecheck, tests and architecture (--run): `npm test` exited with code 127. What it said: [WinError 2] The system cannot find the file specified
@@ -29,7 +21,7 @@ Made by the work-checker skill (scripts/check.py). No AI: the same files always 
 | `cloudflare.config.ts` | yes |
 | `tsconfig.json` | yes |
 | `NOTES.md` | yes |
-| `claude.png` | **no**: `claude.png` is missing |
+| `claude.png` | yes |
 | `chatgpt.png` | yes |
 
 **NOTES.md**
@@ -38,12 +30,12 @@ Made by the work-checker skill (scripts/check.py). No AI: the same files always 
 | --- | --- |
 | NOTES.md starts with the live /mcp URL | yes |
 | The URL is this step's Worker | yes |
-| A Route line (one route kept) | **no**: no `Route:` line, or more than one route left in it (layout in docs/notes-template.md) |
-| An Hours line with your hours | **no**: no `Hours:` line with numbers (layout in docs/notes-template.md) |
-| Practice answers line (`Practice: 1 B, 2 D, …`) | **no**: no `Practice:` line: step 22's scorer reads it (not graded) |
-| Reflection: what you learned | **no**: the reflection line on what you learned is missing or empty |
-| Reflection: what was hard and how you got past it | **no**: the reflection line on what was hard and how you got past it is missing or empty |
-| Reflection: what you will learn next on your own | **no**: the reflection line on what you will learn next on your own is missing or empty |
+| A Route line (one route kept) | yes |
+| An Hours line with your hours | yes |
+| Practice answers line (`Practice: 1 B, 2 D, …`) | yes |
+| Reflection: what you learned | yes |
+| Reflection: what was hard and how you got past it | yes |
+| Reflection: what you will learn next on your own | yes |
 
 **Git**
 
@@ -55,9 +47,9 @@ Made by the work-checker skill (scripts/check.py). No AI: the same files always 
 | `.wrangler/` is not committed | yes |
 | `.cloudflare/` is not committed | yes |
 | `dist/` (build output) is not committed | yes |
-| A lockfile is committed | **no**: no package-lock.json committed: pin versions |
+| A lockfile is committed | yes |
 | Tag step-01-done | not checked: not tagged yet: tag the commit in GitHub Desktop once the step is finished |
-| Everything is committed | not checked: 11 changed or new file(s) not committed yet (review them in GitHub Desktop) |
+| Everything is committed | yes |
 
 **Secrets**
 
@@ -99,5 +91,11 @@ Made by the work-checker skill (scripts/check.py). No AI: the same files always 
 | --- | --- |
 | The live server answers `tools/list` at `https://learn-mcp-step-01.asifkhan83.workers.dev/mcp` | **no**: it answered HTTP 403: {"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1010/","title":"Error 1010: Access denied","st |
 
+**Saved checker reports**
 
-Seal (lets `stepcheck` confirm this report is unedited): 4bbcc810d965f20f
+| Check | Result |
+| --- | --- |
+| `step-01-hello-world\step-check.md` is unedited | yes |
+
+
+Seal (lets `stepcheck` confirm this report is unedited): 3ab00ea0cef6dc81
