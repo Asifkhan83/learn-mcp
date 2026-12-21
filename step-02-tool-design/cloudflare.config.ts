@@ -11,9 +11,9 @@ export default defineConfig({
 		env: {
 			// The notes store. Every copy of the Worker reads and writes this one namespace,
 			// so a note saved through one copy is there for the next request, whichever copy
-			// answers it. No id yet: local dev and tests use a local namespace; add the id
-			// after creating the real one (cf kv namespaces create learn-mcp-step-02-notes).
-			NOTES: bindings.kv(),
+			// answers it. The id is the namespace learn-mcp-step-02-notes (not a secret).
+			// Local dev and tests still use a local copy, so they never touch real notes.
+			NOTES: bindings.kv({ id: "eea7ab2fd1a948a4bb8f153591e19a0d" }),
 		},
 	},
 });
